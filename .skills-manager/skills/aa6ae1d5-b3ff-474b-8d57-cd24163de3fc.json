@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa6ae1d5-b3ff-474b-8d57-cd24163de3fc",
+  "path": "emil-design-eng",
+  "path_key": "emil-design-eng",
+  "enabled": true,
+  "tags": [
+    "design"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wcbsdxg/skills-manager-backup.git",
+    "subpath": "emil-design-eng",
+    "branch": null
+  }
+}

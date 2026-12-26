@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "55921fbf-bc3d-410d-a701-033061f71ed4",
+  "path": "prototype-3",
+  "path_key": "prototype-3",
+  "enabled": true,
+  "tags": [
+    "design"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wcbsdxg/skills-manager-backup.git",
+    "subpath": "prototype-3",
+    "branch": null
+  }
+}

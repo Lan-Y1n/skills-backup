@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "23a825f9-85a0-4136-a6c3-1d75c12a1fa3",
+  "path": "safe-refactor",
+  "path_key": "safe-refactor",
+  "enabled": true,
+  "tags": [
+    "core-eng"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wcbsdxg/skills-manager-backup.git",
+    "subpath": "safe-refactor",
+    "branch": null
+  }
+}

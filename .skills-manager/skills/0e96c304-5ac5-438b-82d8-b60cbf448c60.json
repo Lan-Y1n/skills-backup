@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e96c304-5ac5-438b-82d8-b60cbf448c60",
+  "path": "archify-2",
+  "path_key": "archify-2",
+  "enabled": true,
+  "tags": [
+    "diagram"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wcbsdxg/skills-manager-backup.git",
+    "subpath": "archify-2",
+    "branch": null
+  }
+}

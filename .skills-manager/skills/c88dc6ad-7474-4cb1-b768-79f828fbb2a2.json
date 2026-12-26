@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "c88dc6ad-7474-4cb1-b768-79f828fbb2a2",
+  "path": "write-a-skill",
+  "path_key": "write-a-skill",
+  "enabled": true,
+  "tags": [
+    "meta"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wcbsdxg/skills-manager-backup.git",
+    "subpath": "write-a-skill",
+    "branch": null
+  }
+}

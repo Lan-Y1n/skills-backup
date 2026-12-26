@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "c895fa3e-85f4-4dd1-9b6c-07db0301dd8d",
+  "path": "verify-and-stop",
+  "path_key": "verify-and-stop",
+  "enabled": true,
+  "tags": [
+    "core-eng"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wcbsdxg/skills-manager-backup.git",
+    "subpath": "verify-and-stop",
+    "branch": null
+  }
+}

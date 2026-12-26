@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "ffc045f4-7ce9-471b-a88d-32b98d4bba91",
+  "path": "surgical-patch",
+  "path_key": "surgical-patch",
+  "enabled": true,
+  "tags": [
+    "core-eng"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wcbsdxg/skills-manager-backup.git",
+    "subpath": "surgical-patch",
+    "branch": null
+  }
+}

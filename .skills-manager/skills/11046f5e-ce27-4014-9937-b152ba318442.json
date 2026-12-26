@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "11046f5e-ce27-4014-9937-b152ba318442",
+  "path": "grill-me",
+  "path_key": "grill-me",
+  "enabled": true,
+  "tags": [
+    "core-eng"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wcbsdxg/skills-manager-backup.git",
+    "subpath": "grill-me",
+    "branch": null
+  }
+}

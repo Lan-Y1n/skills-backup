@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d78df8f-a1f4-43f8-938a-122b75bb7e55",
+  "path": "lean-build",
+  "path_key": "lean-build",
+  "enabled": true,
+  "tags": [
+    "core-eng"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wcbsdxg/skills-manager-backup.git",
+    "subpath": "lean-build",
+    "branch": null
+  }
+}

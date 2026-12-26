@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "cae2f45c-16ff-4e60-9ce8-c4d3e130a579",
+  "name": "core-eng",
+  "description": "精简工程核心（9 个）：排障/修补/重构/精益开发/迁移/验证/质询/交接/技能管理",
+  "icon": null,
+  "sort_order": 999
+}

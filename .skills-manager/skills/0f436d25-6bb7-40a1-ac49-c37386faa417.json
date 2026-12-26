@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f436d25-6bb7-40a1-ac49-c37386faa417",
+  "path": "investigate-first",
+  "path_key": "investigate-first",
+  "enabled": true,
+  "tags": [
+    "core-eng"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wcbsdxg/skills-manager-backup.git",
+    "subpath": "investigate-first",
+    "branch": null
+  }
+}

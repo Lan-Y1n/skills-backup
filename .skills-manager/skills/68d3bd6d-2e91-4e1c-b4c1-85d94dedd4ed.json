@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "68d3bd6d-2e91-4e1c-b4c1-85d94dedd4ed",
+  "path": "improve-animations",
+  "path_key": "improve-animations",
+  "enabled": true,
+  "tags": [
+    "design"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wcbsdxg/skills-manager-backup.git",
+    "subpath": "improve-animations",
+    "branch": null
+  }
+}
